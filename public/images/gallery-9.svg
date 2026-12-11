@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Exterior (contoh)">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<g transform="scale(1.0,1.2)"><circle cx="5" cy="38" r="19" fill="#fff" opacity=".18"/><circle cx="328" cy="233" r="10" fill="#fff" opacity=".18"/><circle cx="615" cy="28" r="21" fill="#fff" opacity=".18"/><circle cx="114" cy="291" r="16" fill="#fff" opacity=".18"/><circle cx="249" cy="130" r="7" fill="#fff" opacity=".18"/><circle cx="428" cy="369" r="22" fill="#fff" opacity=".18"/><circle cx="763" cy="0" r="9" fill="#fff" opacity=".18"/><circle cx="630" cy="135" r="20" fill="#fff" opacity=".18"/><circle cx="429" cy="330" r="19" fill="#fff" opacity=".18"/><circle cx="720" cy="489" r="10" fill="#fff" opacity=".18"/><circle cx="303" cy="472" r="5" fill="#fff" opacity=".18"/><circle cx="154" cy="115" r="4" fill="#fff" opacity=".18"/><circle cx="353" cy="158" r="23" fill="#fff" opacity=".18"/><circle cx="468" cy="313" r="14" fill="#fff" opacity=".18"/><circle cx="483" cy="112" r="21" fill="#fff" opacity=".18"/><circle cx="222" cy="71" r="12" fill="#fff" opacity=".18"/><circle cx="149" cy="358" r="19" fill="#fff" opacity=".18"/><circle cx="504" cy="37" r="22" fill="#fff" opacity=".18"/><circle cx="663" cy="328" r="21" fill="#fff" opacity=".18"/><circle cx="354" cy="487" r="20" fill="#fff" opacity=".18"/><circle cx="585" cy="290" r="7" fill="#fff" opacity=".18"/><circle cx="732" cy="309" r="18" fill="#fff" opacity=".18"/><circle cx="299" cy="200" r="5" fill="#fff" opacity=".18"/><circle cx="294" cy="95" r="20" fill="#fff" opacity=".18"/><circle cx="445" cy="30" r="15" fill="#fff" opacity=".18"/><circle cx="288" cy="41" r="14" fill="#fff" opacity=".18"/></g>
+
+<g transform="translate(40.0,186.0) scale(0.9)">
+  <path d="M80 330 L110 272 Q130 242 180 232 L290 216 Q330 168 405 160 L520 160 Q585 165 622 216 L690 232 Q732 242 740 292 L745 330 Q745 346 728 346 L72 346 Q58 346 80 330 Z" fill="#cbd5e1"/>
+  <path d="M318 214 Q345 182 405 178 L430 178 L430 216 Z" fill="#38bdf8"/>
+  <path d="M446 178 L520 178 Q564 184 592 216 L446 216 Z" fill="#38bdf8"/>
+  <rect x="660" y="262" width="52" height="14" rx="7" fill="#fde68a"/>
+  <rect x="92" y="268" width="34" height="12" rx="6" fill="#ef4444" opacity=".85"/>
+  <circle cx="220" cy="346" r="54" fill="#0b1220"/><circle cx="220" cy="346" r="28" fill="#94a3b8"/><circle cx="220" cy="346" r="10" fill="#0b1220"/>
+  <circle cx="600" cy="346" r="54" fill="#0b1220"/><circle cx="600" cy="346" r="28" fill="#94a3b8"/><circle cx="600" cy="346" r="10" fill="#0b1220"/>
+</g>
+
+<rect x="16" y="16" width="160" height="28" rx="14" fill="#0b1220" opacity=".55"/>
+<text x="28" y="35" font-family="Arial,sans-serif" font-size="13" fill="#fff">Exterior (contoh)</text>
+</svg>
