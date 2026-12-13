@@ -7,13 +7,11 @@ use Illuminate\Support\Facades\Auth;
 
 class AuthController extends Controller
 {
-    // Menampilkan halaman login
     public function showLogin()
     {
         return view('auth.login');
     }
 
-    // Memproses login admin
     public function login(Request $request)
     {
         $credentials = $request->validate([
@@ -24,7 +22,21 @@ class AuthController extends Controller
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
 
-            return redirect()->intended(route('dashboard'));
+            $user = Auth::user();
+
+            if ($user->role === 'admin') {
+                return redirect()->route('admin.dashboard');
+            }
+
+            if ($user->role === 'staff') {
+                return redirect()->route('staff.dashboard');
+            }
+
+            Auth::logout();
+
+            return back()->withErrors([
+                'email' => 'Role akun tidak dikenali.',
+            ]);
         }
 
         return back()->withErrors([
@@ -32,7 +44,6 @@ class AuthController extends Controller
         ])->onlyInput('email');
     }
 
-    // Logout admin
     public function logout(Request $request)
     {
         Auth::logout();
