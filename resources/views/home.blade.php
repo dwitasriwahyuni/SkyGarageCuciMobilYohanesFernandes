@@ -12,7 +12,7 @@
             <span>SKY <b>GARAGE</b></span>
         </a>
 
-        <button class="hamb" id="hamb" type="button">☰</button>
+        <button class="hamb" id="hamb">☰</button>
 
         <nav id="nav">
             <a href="#home">Beranda</a>
@@ -115,8 +115,7 @@
                     <h3>Basic Clean</h3>
                     <strong>Rp50.000</strong>
                     <p>Cuci salju, vacuum interior, dan semir ban.</p>
-
-                    <button class="select-service" type="button"
+                    <button class="select-service"
                             data-service="Basic Clean">
                         Pilih layanan
                     </button>
@@ -132,8 +131,7 @@
                         tambahan terhadap hujan dan debu serta
                         meningkatkan kilap body.
                     </p>
-
-                    <button class="select-service" type="button"
+                    <button class="select-service"
                             data-service="Wash & Wax">
                         Pilih layanan
                     </button>
@@ -148,8 +146,7 @@
                         ringan pada body, wax pasta untuk perlindungan
                         dan daya kilap, serta semir ban premium.
                     </p>
-
-                    <button class="select-service" type="button"
+                    <button class="select-service"
                             data-service="Signature Clean">
                         Pilih layanan
                     </button>
@@ -192,7 +189,7 @@
                                 <td>{{ $item[0] }}</td>
                                 <td>{{ $item[1] }}</td>
                                 <td>
-                                    <button class="select-service" type="button"
+                                    <button class="select-service"
                                             data-service="{{ $item[0] }}">
                                         Pilih
                                     </button>
@@ -326,9 +323,11 @@
                 </button>
 
                 <p id="booking-feedback"
-                   class="feedback" role="status"></p>
+                   class="feedback"
+                   role="status"></p>
 
             </form>
+
         </div>
     </section>
 
@@ -389,6 +388,7 @@
             <a href="#home">Beranda</a>
             <a href="#services">Layanan</a>
             <a href="#booking">Booking</a>
+            <a href="{{ url('/login') }}">Login staf</a>
         </div>
 
         <small>
@@ -399,16 +399,4 @@
     </div>
 </footer>
 
-<!-- LOGIN STAF -->
-<div class="login-staf-area">
-    <a href="{{ route('login') }}" class="btn-login">
-        Login Staf
-    </a>
-</div>
-
 @endsection
-
-@push('scripts')
-    <script src="{{ asset('js/config.js') }}"></script>
-    <script src="{{ asset('js/main.js') }}"></script>
-@endpush
