@@ -5,28 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>@yield('title', 'SKY Garage | Cuci Mobil & Detailing')</title>
+    <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <meta name="description" content="Informasi layanan, harga, lokasi, dan booking Sky Garage.">
+    <title>@yield('title', 'Sky Garage Cuci Mobil')</title>
 
-    <link rel="icon" href="{{ asset('images/logonya.png') }}">
+    {{-- Tailwind CSS dan Vite --}}
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 
-    <!-- CSS Company Profile lama -->
+    {{-- CSS Company Profile dan Dashboard --}}
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    @stack('styles')
 </head>
 
 <body>
 
     @yield('content')
 
-    <!-- JavaScript Company Profile lama -->
-    <script src="{{ asset('js/config.js') }}"></script>
-    <script src="{{ asset('js/gallery-data.js') }}"></script>
-    <script src="{{ asset('js/main.js') }}"></script>
+    @stack('scripts')
 
 </body>
 </html>
